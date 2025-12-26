@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kemal Sitesi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            text-align: center;
+            margin-top: 100px;
+        }
+        button {
+            padding: 12px 22px;
+            margin: 10px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        #mesaj {
+            margin-top: 30px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Kemal Sistemi</h2>
+
+    <button onclick="ellemek()">Kemal’i ellemek için dokunun</button>
+    <button onclick="satmak()">Kemal’i satmak için dokunun</button>
+
+    <p id="mesaj"></p>
+
+    <script>
+        function ellemek() {
+            document.getElementById("mesaj").innerText = "Kemal hamile kaldı";
+        }
+
+        function satmak() {
+            document.getElementById("mesaj").innerText = "Esc olarak işe alındı";
+        }
+    </script>
+
+</body>
+</html>
